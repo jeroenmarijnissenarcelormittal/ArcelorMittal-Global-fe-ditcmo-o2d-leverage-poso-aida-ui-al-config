@@ -1,3 +1,0 @@
-<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns="sap.m">
-    <TextArea id="ExtServiceReqText" editable="{= ${ui>/editMode} === 'Editable' }" rows="10" width="100%" value="{ServicereqMapping}" growing="true"/>
-</core:FragmentDefinition>
